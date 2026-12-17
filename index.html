@@ -50,7 +50,7 @@ h2{font-size:clamp(30px,min(4.6vw,6.6vh),64px)}h3{font-size:clamp(21px,3.4vh,28p
 .hero{height:calc(100svh - 110px);min-height:440px;max-height:940px}
 h1{font-size:clamp(40px,min(6.5vw,10.5vh),96px);max-width:17ch}
 .hero .in{padding-bottom:clamp(26px,6.5vh,64px)}.hero p{margin:clamp(10px,2.4vh,22px) 0 clamp(14px,3.4vh,30px)}
-.portes{margin-top:clamp(18px,3.6vh,60px)}.porte div{aspect-ratio:auto;height:clamp(170px,calc(100svh - 15vh - 336px),560px)}.porte h3{margin:clamp(10px,2.2vh,24px) 0 4px}.porte b{margin-top:clamp(6px,1.4vh,14px)}
+.portes{margin-top:clamp(18px,3.6vh,60px)}.porte div{aspect-ratio:auto;height:clamp(320px,calc(100svh - 76px - 15vh - 7.2vh - 3.6vh - 12px),760px)}
 .tabs{margin:clamp(16px,4vh,44px) 0 clamp(8px,1.8vh,18px)}.carte div{padding:clamp(8px,1.7vh,20px) 0}.carte em{font-size:clamp(20px,3.2vh,26px)}.pied{margin-top:clamp(14px,3vh,34px)}
 .dounia .ph{aspect-ratio:auto;height:clamp(320px,calc(100svh - 76px - 15vh),820px)}.dounia p{margin-top:clamp(10px,2vh,22px)}.eq{margin-top:clamp(14px,3vh,34px)}.eq a{padding:clamp(8px,1.7vh,18px) 0}.eq b{font-size:clamp(20px,3vh,25px)}
 .postes{margin:clamp(18px,4vh,56px) 0 0}.poste .ph{aspect-ratio:auto;height:clamp(140px,calc(46svh - 150px),440px)}.poste h3{margin:clamp(10px,2vh,20px) 0 4px}.poste strong{margin-top:clamp(6px,1.4vh,14px);font-size:clamp(24px,3.6vh,30px)}
@@ -74,7 +74,16 @@ h1{font-size:clamp(36px,10.5vw,46px)}.hero p{font-size:16px;margin:14px 0 20px}
 .ev .im{height:300px}.ev .tx{padding:44px 20px}.ev li{flex-wrap:wrap;gap:4px 16px}
 .venir .tx{padding:48px 20px}.venir .ph{min-height:0;height:300px}
 footer svg{height:80px}
-}/*fin-ajuste-mobile*/@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+}/*fin-ajuste-mobile*//*texte-sur-photo*/
+.porte{display:grid;grid-template-rows:1fr auto auto auto;color:#fff;text-align:center}
+.porte div{grid-area:1/1/5/2;position:relative}
+.porte div::after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#150e09e0 0,#150e09a8 24%,#150e0940 46%,#150e0900 62%);transition:opacity .4s}
+.porte h3,.porte p,.porte b{grid-column:1;position:relative;z-index:1;margin-inline:auto;padding-inline:20px}
+.porte h3{grid-row:2;margin-top:0;margin-bottom:6px;color:#fff}.porte p{grid-row:3;color:#f3e9dc;max-width:34ch}
+.porte b{grid-row:4;margin-top:12px;margin-bottom:clamp(20px,4vh,34px);padding-inline:0;color:var(--sable)}
+.porte:hover div::after{opacity:.85}
+@media(max-width:900px){.porte div{height:58svh}.porte h3{margin:0 0 6px}}
+/*fin-texte-sur-photo*/@media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style></head><body>
 <svg width="0" height="0" style="position:absolute"><symbol id="l" viewBox="0 0 110 170"><path d="M6 168V56a49 49 0 0 1 98 0v14" fill="none" stroke="currentColor" stroke-width="3"/><text x="59" y="137" text-anchor="middle" font-family="Bodoni Moda,Didot,serif" font-size="70" letter-spacing="-3" fill="currentColor">49</text></symbol></svg>
 <div class="note">Maquette préparée par esthéJob pour l’Atelier 49. Textes et photos à valider ensemble.</div>
